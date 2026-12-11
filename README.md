@@ -256,7 +256,7 @@ harness/
 ├── atfix.test.mjs         8 tests — the @-fix contract
 ├── i18n.test.mjs          every pack key resolves against the app catalog
 ├── dump-keys.ts           regenerates en-flat.json from the Hermes source
-└── en-flat.json           the flattened app catalog (5,065 keys — the pack covers all of them)
+└── en-flat.json           the flattened app catalog (6,150 keys — the pack covers all of them)
 
 assets/fonts/
 ├── Vazirmatn-Variable.woff2   the subset the build inlines
@@ -334,8 +334,8 @@ Three decisions worth knowing:
   inline style `applyTheme` writes. Consequence: while the font is on, Settings
   ▸ Chat Font shows the theme default. Turning the plugin off restores it
   exactly — nothing was overwritten.
-- **The locale pack is complete.** All 5,065 of the app's strings, including the
-  660 whose English entry is a function — those are written as positional `{0}`,
+- **The locale pack is complete.** All 6,150 of the app's strings, including the
+  886 whose English entry is a function — those are written as positional `{0}`,
   `{1}` strings, which the SDK's merge wraps back into the same call shape.
   `merge_fa.py` asserts every key against the flattened `en.ts` catalog, so a
   mistyped dot-path fails the build instead of silently never rendering.

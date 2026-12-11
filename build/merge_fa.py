@@ -38,7 +38,7 @@ ENGLISH_IS_FINE = {
     'YOLO', 'IDEA.md', 'Bots', 'Free', 'Docs', 'Pet', 'TigerVNC', 'Xfce',
     'ElevenLabs', 'OpenAI', 'Slack', 'Linear', 'Notion', 'Spotify', 'Zoom',
     'VNC', 'TCP', 'UDP', 'HTTP', 'HTTPS', 'LAN', 'VPN', 'Wi-Fi', 'CLI', 'TUI',
-    'Skunkworks',
+    'Skunkworks', 'GitLab', 'Daybreak',
     # A real email placeholder -- translating it would break the example.
     'you@example.com',
     # An em-dash pill: the "unavailable" state renders a dash, not a word.

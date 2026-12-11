@@ -33,6 +33,19 @@ CHANGELOG = os.path.join(ROOT, 'CHANGELOG.md')
 # What each version section should say. Keyed by version so release.py is the
 # one place a release is described, and CHANGELOG.md can never drift from it.
 ENTRIES = {
+    '1.3.0': [
+        'Synced to the current Hermes catalog: all 6,150 app strings are now '
+        'translated (886 of them are functions written as positional {0}/{1} '
+        'placeholders), up from 5,065.',
+        'Translated the redesigned shell wording (Agents, Chats, Library, '
+        'Routines, Machines), the new settings pages (backup, billing, gateway '
+        'web access, memory layers), the update waiting panel, Inbox, model '
+        'picker and the simplified agents layout.',
+        'Pruned 159 strings the app no longer ships and updated the ones it '
+        'reworded, so the pack asserts clean against the real catalog again.',
+        'Verified against the current SDK: every symbol the plugin imports is '
+        'still exported by Hermes Desktop.',
+    ],
     '1.2.0': [
         'Persian UI language now covers the whole app — all 5,065 catalog strings, '
         'including the 660 whose English entry is a function (interpolators and '

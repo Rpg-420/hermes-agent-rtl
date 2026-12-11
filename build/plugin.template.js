@@ -119,7 +119,7 @@ const SCOPES = [
  * blank label. `rtl: true` is what makes `applyDocumentLocale` set `dir="rtl"`.
  *
  * Keys are the real flattened dot-paths of `apps/desktop/src/i18n/en.ts`
- * (5065 of them); only the highest-traffic surfaces are translated here, which
+ * (6150 of them); only the highest-traffic surfaces are translated here, which
  * is exactly the merge-over-English contract. Values that are functions in
  * English (`t(...)`) are left to English — a positional `{0}` rewrite of a
  * plural rule reads worse than the shipped string.
@@ -459,7 +459,7 @@ function PersianTool({ prefs, update }) {
 /* Single source of truth for the version. build.py stamps it into the built
    plugin.js and the release zip, and CHANGELOG.md is written to match, so the
    three never drift. Bump this, then `python build/release.py`. */
-const VERSION = '1.2.0'
+const VERSION = '1.3.0'
 
 export default {
   id: ID,
